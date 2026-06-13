@@ -1,6 +1,4 @@
 # PINN — Damped Harmonic Oscillator
-### GSoC 2026 ML4SCI | GENIE/PINNDE Evaluation Task
-
 A Physics-Informed Neural Network (PINN) that solves the damped harmonic oscillator ODE without any training data — using only the physics equation itself as the loss function.
 
 ---
@@ -91,13 +89,3 @@ matplotlib
 - **Why tanh:** ReLU has zero second derivative everywhere — autograd can't compute x'' through it. tanh is smooth and infinitely differentiable.
 - **Training:** 30,000 epochs, Adam optimizer (lr=5e-4), 3,000 collocation points per epoch
 
----
-
-## Connection to PINNDE Project
-
-This evaluation task directly demonstrates the core mechanism behind the GENIE PINNDE project. The reverse-time diffusion equation used in particle shower generation is a high-dimensional PDE — the same PINN approach (physics residual as loss + autograd derivatives) scales to that setting. This oscillator serves as a 1D proof-of-concept for the full pipeline.
-
----
-
-## Author
-Binoy Saha | [github.com/binoysaha025](https://github.com/binoysaha025) | binoysaha025@gmail.com

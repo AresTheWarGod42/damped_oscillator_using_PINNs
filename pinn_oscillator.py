@@ -8,8 +8,6 @@ ICs:       x(0) = 0.7,   dx/dz(0) = 1.2
 File structure:
     pinn_oscillator.py   ← this file (model + training + evaluation)
     outputs/             ← plots saved here (auto-created)
-
-Author: Binoy Saha
 """
 
 # ─────────────────────────────────────────────────────────────────────────────
